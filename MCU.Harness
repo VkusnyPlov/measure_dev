@@ -1,0 +1,4 @@
+1=30k_in1,30k_in2,300k_in1,300k_in2,3M_in1,3M_in2
+2=CS,SCLK,SDATA
+3=MCU_TX,MCU_RX
+4=temp1,temp2,temp3,temp4,temp5,temp6,temp7,temp8
