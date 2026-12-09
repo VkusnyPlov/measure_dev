@@ -1,0 +1,34 @@
+Change Component Designator: OldDesignator=VD1 NewDesignator=VD2
+Change Component Designator: OldDesignator=VD2 NewDesignator=VD3
+Change Component Designator: OldDesignator=VD3 NewDesignator=VD4
+Change Component Designator: OldDesignator=VD4 NewDesignator=VD5
+Change Component Designator: OldDesignator=VD5 NewDesignator=VD6
+Change Component Designator: OldDesignator=VD6 NewDesignator=VD7
+Change Component Designator: OldDesignator=VD7 NewDesignator=VD8
+Change Component Designator: OldDesignator=VD8 NewDesignator=VD9
+Change Component Designator: OldDesignator=VD9 NewDesignator=VD10
+Change Component Designator: OldDesignator=VD10 NewDesignator=VD11
+Change Component Designator: OldDesignator=VD11 NewDesignator=VD12
+Change Component Designator: OldDesignator=VD12 NewDesignator=VD13
+Change Component Designator: OldDesignator=VD13 NewDesignator=VD14
+Change Component Designator: OldDesignator=VD14 NewDesignator=VD15
+Change Component Designator: OldDesignator=VD15 NewDesignator=VD16
+Change Component Designator: OldDesignator=VD16 NewDesignator=VD17
+Change Component Designator: OldDesignator=VD17 NewDesignator=VD18
+Change Component Designator: OldDesignator=VD18 NewDesignator=VD19
+Change Component Designator: OldDesignator=VD19 NewDesignator=VD20
+Change Component Designator: OldDesignator=VD20 NewDesignator=VD21
+Added Component: Designator=VD1(SOD-323)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://static.chipdip.ru/lib/635/DOC059635678.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "UMW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "max Current"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-323"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "CDSOD323-T03C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pppm"; Value = "-"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reverse Voltage"; Value = "3.3 V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=iso_GND Pin=VD1-A
+Added Pin To Net: NetName=NetC1_2 Pin=VD1-C
+Change Net Name : Old Net Name=NetVD1_C New Net Name=NetVD2_C
+Change Net Name : Old Net Name=NetVD4_4 New Net Name=NetVD5_4
+Change Net Name : Old Net Name=NetVD4_6 New Net Name=NetVD5_6
+Added Member To Class: ClassName=MCU Member=Component VD4 ESDA5V3L

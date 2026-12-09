@@ -1,0 +1,154 @@
+Removed Pin From Net: NetName=iso_GND Pin=XP9-2
+Removed Pin From Net: NetName=NetR42_1 Pin=XP10-1
+Removed Pin From Net: NetName=iso_GND Pin=XP10-2
+Removed Pin From Net: NetName=NetR43_1 Pin=XP11-1
+Removed Pin From Net: NetName=iso_GND Pin=XP11-2
+Removed Pin From Net: NetName=NetR44_1 Pin=XP12-1
+Removed Pin From Net: NetName=iso_GND Pin=XP12-2
+Removed Pin From Net: NetName=NetR49_1 Pin=XP13-1
+Removed Pin From Net: NetName=iso_GND Pin=XP13-2
+Removed Pin From Net: NetName=NetR50_1 Pin=XP14-1
+Removed Pin From Net: NetName=iso_GND Pin=XP14-2
+Removed Pin From Net: NetName=NetR51_1 Pin=XP15-1
+Removed Pin From Net: NetName=iso_GND Pin=XP15-2
+Removed Pin From Net: NetName=NetR52_1 Pin=XP16-1
+Removed Pin From Net: NetName=iso_GND Pin=XP16-2
+Removed Member From Class: ClassName=TEMP_MEASURE Member=XP11
+Removed Member From Class: ClassName=TEMP_MEASURE Member=XP12
+Removed Member From Class: ClassName=TEMP_MEASURE Member=XP13
+Removed Member From Class: ClassName=TEMP_MEASURE Member=XP14
+Removed Member From Class: ClassName=TEMP_MEASURE Member=XP15
+Removed Member From Class: ClassName=TEMP_MEASURE Member=XP16
+Change Component Footprint: Designator=XP9 Old Footprint=430450200 New Footprint=430450800
+Change Component Footprint: Designator=XP10 Old Footprint=430450200 New Footprint=430450800
+Change Component Comment : Designator=XP9 Old Comment=430450200 New Comment=430450800
+Change Component Comment : Designator=XP10 Old Comment=430450200 New Comment=430450800
+Change component parameters: Designator = "XP9" ("XP9"); Footprint = "430450200"; UniqueID = "\ZGGNACER\LKUREQPC" ("\ZGGNACER\LKUREQPC")
+Change component parameters (AddParameter): Name = "Datasheet"; Value = "https://www.molex.com/en-us/products/part-detail/430450200#mates-with-use-with"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Imax"; Value = "8.5 A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "MOLEX"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mating Connector"; Value = "430250200"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part Number"; Value = "430450800"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin1"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin2"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin3"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin4"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin5"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin6"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin7"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin8"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin9"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin10"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin11"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin12"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin13"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin14"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin15"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin16"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin17"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin18"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin19"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin20"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin21"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin22"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin23"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin24"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin25"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin26"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin27"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin28"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin29"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin30"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin31"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin32"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin33"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin34"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin35"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin36"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin37"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin38"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin39"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin40"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin41"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin42"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin43"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin44"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin45"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin46"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin47"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin48"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin49"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin50"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Umax"; Value = "600 VAC"; VariantName = "[No Variations]"
+Change component parameters: Designator = "XP10" ("XP10"); Footprint = "430450200"; UniqueID = "\ZGGNACER\ZMENJHNS" ("\ZGGNACER\ZMENJHNS")
+Change component parameters (AddParameter): Name = "Datasheet"; Value = "https://www.molex.com/en-us/products/part-detail/430450200#mates-with-use-with"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Imax"; Value = "8.5 A"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Manufacturer"; Value = "MOLEX"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Mating Connector"; Value = "430250200"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Part Number"; Value = "430450800"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin1"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin2"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin3"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin4"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin5"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin6"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin7"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin8"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin9"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin10"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin11"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin12"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin13"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin14"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin15"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin16"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin17"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin18"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin19"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin20"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin21"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin22"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin23"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin24"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin25"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin26"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin27"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin28"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin29"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin30"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin31"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin32"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin33"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin34"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin35"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin36"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin37"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin38"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin39"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin40"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin41"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin42"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin43"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin44"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin45"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin46"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin47"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin48"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin49"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "pin50"; Value = "???"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Umax"; Value = "600 VAC"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetR42_1 Pin=XP9-2
+Added Pin To Net: NetName=NetR43_1 Pin=XP9-3
+Added Pin To Net: NetName=NetR44_1 Pin=XP9-4
+Added Pin To Net: NetName=iso_GND Pin=XP9-5
+Added Pin To Net: NetName=iso_GND Pin=XP9-6
+Added Pin To Net: NetName=iso_GND Pin=XP9-7
+Added Pin To Net: NetName=iso_GND Pin=XP9-8
+Added Pin To Net: NetName=NetR49_1 Pin=XP10-1
+Added Pin To Net: NetName=NetR50_1 Pin=XP10-2
+Added Pin To Net: NetName=NetR51_1 Pin=XP10-3
+Added Pin To Net: NetName=NetR52_1 Pin=XP10-4
+Added Pin To Net: NetName=iso_GND Pin=XP10-5
+Added Pin To Net: NetName=iso_GND Pin=XP10-6
+Added Pin To Net: NetName=iso_GND Pin=XP10-7
+Added Pin To Net: NetName=iso_GND Pin=XP10-8

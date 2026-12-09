@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=VBus_ext Pin=XP5-1
+Removed Pin From Net: NetName=VBus Pin=XP5-2
+Added Pin To Net: NetName=VBus Pin=XP5-1
+Added Pin To Net: NetName=VBus_ext Pin=XP5-2
